@@ -1,0 +1,148 @@
+{
+  "company_name": "Vanguard Heavy Machinery Co.",
+  "ticker_alias": "VHMC",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "volume_price",
+  "fx_curve": null,
+  "segments": null,
+  "drivers": {
+    "mode": "volume_price",
+    "base_customers_k": null,
+    "annual_new_customers_k": null,
+    "annual_nrr": null,
+    "new_customer_arpu_usd": null,
+    "base_volume_m": 612.36,
+    "volume_growth": [
+      0.0585,
+      0.052,
+      0.0455,
+      0.039,
+      0.0325
+    ],
+    "base_asp_usd": 109.51,
+    "asp_growth": [
+      0.0315,
+      0.028,
+      0.0245,
+      0.021,
+      0.0175
+    ],
+    "base_ending_stores": null,
+    "net_new_stores": null,
+    "base_rev_per_store_m": null,
+    "sssg_rates": null,
+    "forecast_gm": [
+      0.3653,
+      0.3683,
+      0.3713,
+      0.3743,
+      0.3773
+    ],
+    "fx_secondary_segment": null
+  },
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.107,
+      0.104,
+      0.101,
+      0.098,
+      0.095
+    ],
+    "rd_pct_rev": [
+      0.032,
+      0.031,
+      0.03,
+      0.029,
+      0.028
+    ],
+    "sbc_pct_rev": [
+      0.008,
+      0.005,
+      0.005,
+      0.005,
+      0.005
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.052,
+      0.05,
+      0.048,
+      0.046,
+      0.044
+    ],
+    "da_mode": "ppe_waterfall",
+    "da_pct_rev": null,
+    "existing_ppe_da_schedule": [
+      2591.2,
+      2253.22,
+      1915.23,
+      1577.25,
+      1239.27
+    ],
+    "new_capex_useful_life_years": 8,
+    "capex_first_year_dep_factor": 1.0,
+    "dso_days": [
+      50.5,
+      50.0,
+      49.5,
+      49.0,
+      48.5
+    ],
+    "dio_days": [
+      98.0,
+      97.2,
+      96.4,
+      95.6,
+      94.8
+    ],
+    "prepaid_pct_rev": [
+      0.0295,
+      0.0295,
+      0.0295,
+      0.0295,
+      0.0295
+    ],
+    "dpo_days": [
+      65.5,
+      66.0,
+      66.5,
+      67.0,
+      67.5
+    ],
+    "deferred_rev_pct_rev": [
+      0.0466,
+      0.0486,
+      0.0506,
+      0.0526,
+      0.0546
+    ],
+    "accrued_pct_opex": [
+      0.1719,
+      0.1719,
+      0.1719,
+      0.1719,
+      0.1719
+    ],
+    "tax_mode": "flat",
+    "tax_rates": [
+      0.22,
+      0.22,
+      0.22,
+      0.22,
+      0.22
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

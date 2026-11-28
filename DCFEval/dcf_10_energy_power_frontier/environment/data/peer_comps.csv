@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Energy Corp.,P1EN,0.87,27406.3,9137.9,1453.8,0.24
+Beta Energy Corp.,P2EN,0.81,13322.2,8326.5,1445.3,0.25
+Gamma Energy Corp.,P3EN,0.8,40683.9,23841.1,6732.2,0.24
+Delta Energy Corp.,P4EN,0.74,21877.4,8363.5,2045.5,0.23
+Omega Energy Corp.,P5EN,0.8,28387.6,10924.2,5048.1,0.21

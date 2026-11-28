@@ -1,0 +1,47 @@
+# Analyst Data Room Memo — {{ spec.company.company_name }} ({{ spec.company.ticker_alias }})
+
+**Sector:** {{ spec.company.sector }}
+**Valuation Date:** {{ spec.company.valuation_date }}
+**Reporting Currency & Units:** USD millions (except per-share prices in USD and share counts in millions)
+
+## Company Overview
+{{ spec.company.description }}
+
+## Important Accounting & Footnote Disclosures
+
+1. **Cost Structure Convention (D&A and SBC):**
+   - Historical and projected `COGS`, `SG&A`, and `R&D` are reported **excluding Depreciation & Amortization (D&A)**. Accordingly, `EBITDA = Gross Profit - SG&A - R&D` and `EBIT = EBITDA - D&A`.
+   - Stock-Based Compensation (`SBC`) is **already embedded inside reported SG&A and R&D** (and disclosed separately as a memo line).
+   {% if spec.features.sbc_mode == "real_expense" %}
+   - **Valuation Policy on SBC:** Investment committee policy treats SBC as a **true economic dilution/cash-equivalent operating cost**. Therefore, **DO NOT add back SBC** when calculating Unlevered Free Cash Flow (`UFCF = NOPAT + D&A - CapEx - Delta NWC`).
+   {% else %}
+   - **Valuation Policy on SBC:** Standard non-cash convention applies. **ADD BACK SBC** when calculating Unlevered Free Cash Flow (`UFCF = NOPAT + D&A + SBC - CapEx - Delta NWC`).
+   {% endif %}
+
+{% if spec.features.has_historical_normalization %}
+2. **One-Time Restructuring Charges in Historical SG&A:**
+   - Reported SG&A in `income_statement.csv` includes non-recurring plant/workforce restructuring charges (`One_Time_Restructuring` memo row: FY2023 = ${{ "%.2f"|format(spec.hist_income[1].one_time_restructuring) }}M, FY2024 = ${{ "%.2f"|format(spec.hist_income[2].one_time_restructuring) }}M).
+   - Forecast SG&A % of revenue assumptions are already specified on a **normalized, recurring basis** (no restructuring recurs in FY2025E–FY2029E).
+{% endif %}
+
+3. **Balance Sheet Classification Notes (FY2024 Ending):**
+   - **Cash vs. Restricted Cash:** `Cash & Cash Equivalents` (${{ "%.2f"|format(spec.hist_balance[2].cash_and_equivalents) }}M) and `Marketable Securities` (${{ "%.2f"|format(spec.hist_balance[2].marketable_securities) }}M) are unrestricted and freely available. `Restricted Cash` (${{ "%.2f"|format(spec.hist_balance[2].restricted_cash) }}M) is pledged as collateral under operational guarantees and **MUST BE EXCLUDED** from both Operating NWC and the Enterprise-to-Equity Value cash add-back.
+   - **Short-Term Debt:** `Short-Term Debt & Current Portion of LT Debt` (${{ "%.2f"|format(spec.hist_balance[2].short_term_debt_and_cpltd) }}M) is a financing liability: **EXCLUDE** from Operating NWC and **INCLUDE** in Total Debt in the EV-to-Equity bridge.
+   - **Finance Leases:** `Finance Lease Liabilities` (${{ "%.2f"|format(spec.hist_balance[2].finance_lease_liabilities) }}M) are debt-like obligations and **MUST BE INCLUDED** in Total Debt.
+   {% if spec.hist_balance[2].equity_method_investments > 0 %}
+   - **Equity Method Investments:** Non-controlling minority stakes in unconsolidated affiliates carried at ${{ "%.2f"|format(spec.hist_balance[2].equity_method_investments) }}M are non-operating assets and should be **ADDED** in the EV-to-Equity bridge.
+   {% endif %}
+   {% if spec.hist_balance[2].unfunded_pension_liability > 0 %}
+   - **Unfunded Pension Liability:** Pre-tax unfunded defined-benefit pension obligation is ${{ "%.2f"|format(spec.hist_balance[2].unfunded_pension_liability) }}M. Since pension contributions are tax-deductible, deduct the **after-tax** amount `Unfunded Pension * (1 - Marginal Tax Rate)` in the EV-to-Equity bridge.
+   {% endif %}
+   {% if spec.features.has_convertible_debt %}
+   - **Convertible Notes:** See `capital_structure.json` for Senior Convertible Notes terms (principal and conversion price). Evaluate conversion strictly under the **If-Converted Method**: convert into equity if and only if the post-conversion implied share price exceeds the conversion price (in which case remove the convertible principal from Total Debt in the bridge and add `Principal / Conversion Price` shares to diluted shares).
+   {% endif %}
+
+{% if spec.features.tax_mode == "nol_80_cap" %}
+4. **Net Operating Loss (NOL) Carryforward Schedule:**
+   - As of FY2024 year-end, the company holds **${{ "%.2f"|format(spec.operating.beginning_nol_balance) }}M** of federal NOL carryforwards subject to the post-TCJA **80% taxable income utilization limit**.
+   - In any forecast year with `EBIT <= 0`: Cash Taxes = `0`, NOL Utilized = `0`, and `Ending NOL = Beginning NOL + |EBIT|`.
+   - In any forecast year with `EBIT > 0`: `NOL Utilized = MIN(Beginning NOL, 0.80 * EBIT)`, `Taxable EBIT = EBIT - NOL Utilized`, `Cash Taxes = Taxable EBIT * Tax Rate`, and `Ending NOL = Beginning NOL - NOL Utilized`.
+   - `NOPAT = EBIT - Cash Taxes`.
+{% endif %}

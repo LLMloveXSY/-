@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Global Corp.,P1GL,1.33,18347.4,6871.8,3283.3,0.23
+Beta Global Corp.,P2GL,1.25,24314.0,12174.0,4079.1,0.25
+Gamma Global Corp.,P3GL,1.26,23615.6,11309.5,3346.4,0.19
+Delta Global Corp.,P4GL,1.31,14036.4,3608.5,1280.3,0.22
+Omega Global Corp.,P5GL,1.35,13540.9,3218.2,1755.1,0.21

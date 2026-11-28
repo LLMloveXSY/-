@@ -1,0 +1,189 @@
+{
+  "company_name": "Solstice Grid & Power Corp.",
+  "ticker_alias": "SGPC",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "volume_price",
+  "fx_curve": {
+    "foreign_currency": "EUR",
+    "hist_usd_per_fx": [
+      1.06,
+      1.07,
+      1.08
+    ],
+    "forecast_usd_per_fx": [
+      1.07,
+      1.06,
+      1.05,
+      1.04,
+      1.03
+    ]
+  },
+  "segments": null,
+  "drivers": {
+    "mode": "volume_price",
+    "base_customers_k": null,
+    "annual_new_customers_k": null,
+    "annual_nrr": null,
+    "new_customer_arpu_usd": null,
+    "base_volume_m": 134.45,
+    "volume_growth": [
+      0.0715,
+      0.0618,
+      0.0553,
+      0.0455,
+      0.039
+    ],
+    "base_asp_usd": 143.87,
+    "asp_growth": [
+      0.0385,
+      0.0332,
+      0.0297,
+      0.0245,
+      0.021
+    ],
+    "base_ending_stores": null,
+    "net_new_stores": null,
+    "base_rev_per_store_m": null,
+    "sssg_rates": null,
+    "forecast_gm": [
+      0.5677,
+      0.5707,
+      0.5737,
+      0.5767,
+      0.5797
+    ],
+    "fx_secondary_segment": {
+      "name": "International Operations (FX)",
+      "currency": "EUR",
+      "hist_revenue_local": [
+        3901.89,
+        4728.97,
+        5051.85
+      ],
+      "forecast_growth_local": [
+        0.12,
+        0.105,
+        0.095,
+        0.08,
+        0.07
+      ],
+      "forecast_gm": [
+        0.5467,
+        0.5487,
+        0.5507,
+        0.5527,
+        0.5547
+      ],
+      "hist_gm": [
+        0.5447,
+        0.5447,
+        0.5447
+      ]
+    }
+  },
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.1031,
+      0.1001,
+      0.0971,
+      0.0941,
+      0.0911
+    ],
+    "rd_pct_rev": [
+      0.0147,
+      0.0137,
+      0.0127,
+      0.0117,
+      0.0107
+    ],
+    "sbc_pct_rev": [
+      0.008,
+      0.005,
+      0.005,
+      0.005,
+      0.005
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.1511,
+      0.1491,
+      0.1471,
+      0.1451,
+      0.1431
+    ],
+    "da_mode": "ppe_waterfall",
+    "da_pct_rev": null,
+    "existing_ppe_da_schedule": [
+      3536.48,
+      3075.2,
+      2613.92,
+      2152.64,
+      1691.36
+    ],
+    "new_capex_useful_life_years": 8,
+    "capex_first_year_dep_factor": 1.0,
+    "dso_days": [
+      48.0,
+      47.5,
+      47.0,
+      46.5,
+      46.0
+    ],
+    "dio_days": [
+      42.0,
+      41.2,
+      40.4,
+      39.6,
+      38.8
+    ],
+    "prepaid_pct_rev": [
+      0.0226,
+      0.0226,
+      0.0226,
+      0.0226,
+      0.0226
+    ],
+    "dpo_days": [
+      49.5,
+      50.0,
+      50.5,
+      51.0,
+      51.5
+    ],
+    "deferred_rev_pct_rev": [
+      0.0162,
+      0.0182,
+      0.0202,
+      0.0222,
+      0.0242
+    ],
+    "accrued_pct_opex": [
+      0.2044,
+      0.2044,
+      0.2044,
+      0.2044,
+      0.2044
+    ],
+    "tax_mode": "step_change",
+    "tax_rates": [
+      0.15,
+      0.15,
+      0.21,
+      0.21,
+      0.21
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

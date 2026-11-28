@@ -1,0 +1,199 @@
+{
+  "company_name": "Helios Therapeutics Group",
+  "ticker_alias": "HLTG",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "multi_segment",
+  "fx_curve": null,
+  "segments": [
+    {
+      "name": "Oncology Portfolio",
+      "currency": "USD",
+      "hist_revenue_local": [
+        7392.98,
+        5599.53,
+        6033.91
+      ],
+      "forecast_growth_local": [
+        0.071,
+        0.0617,
+        0.0596,
+        0.048,
+        0.0381
+      ],
+      "forecast_gm": [
+        0.7995,
+        0.8015,
+        0.8035,
+        0.8055,
+        0.8075
+      ],
+      "hist_gm": [
+        0.7975,
+        0.7975,
+        0.7975
+      ]
+    },
+    {
+      "name": "Immunology Portfolio",
+      "currency": "USD",
+      "hist_revenue_local": [
+        5464.38,
+        4138.79,
+        4459.85
+      ],
+      "forecast_growth_local": [
+        0.0936,
+        0.0778,
+        0.0679,
+        0.0582,
+        0.0451
+      ],
+      "forecast_gm": [
+        0.8695,
+        0.8715,
+        0.8735,
+        0.8755,
+        0.8775
+      ],
+      "hist_gm": [
+        0.8675,
+        0.8675,
+        0.8675
+      ]
+    },
+    {
+      "name": "Rare Disease & Royalties",
+      "currency": "USD",
+      "hist_revenue_local": [
+        3214.34,
+        2434.58,
+        2623.44
+      ],
+      "forecast_growth_local": [
+        0.1021,
+        0.0993,
+        0.0833,
+        0.0737,
+        0.0693
+      ],
+      "forecast_gm": [
+        0.8595,
+        0.8615,
+        0.8635,
+        0.8655,
+        0.8675
+      ],
+      "hist_gm": [
+        0.8575,
+        0.8575,
+        0.8575
+      ]
+    }
+  ],
+  "drivers": null,
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.1976,
+      0.1946,
+      0.1916,
+      0.1886,
+      0.1856
+    ],
+    "rd_pct_rev": [
+      0.3,
+      0.299,
+      0.298,
+      0.297,
+      0.296
+    ],
+    "sbc_pct_rev": [
+      0.065,
+      0.062,
+      0.059,
+      0.056,
+      0.053
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.0548,
+      0.0528,
+      0.0508,
+      0.0488,
+      0.0468
+    ],
+    "da_mode": "pct_of_rev",
+    "da_pct_rev": [
+      0.038,
+      0.038,
+      0.038,
+      0.038,
+      0.038
+    ],
+    "existing_ppe_da_schedule": null,
+    "new_capex_useful_life_years": null,
+    "capex_first_year_dep_factor": 1.0,
+    "dso_days": [
+      88.0,
+      87.5,
+      87.0,
+      86.5,
+      86.0
+    ],
+    "dio_days": [
+      165.0,
+      164.2,
+      163.4,
+      162.6,
+      161.8
+    ],
+    "prepaid_pct_rev": [
+      0.0268,
+      0.0268,
+      0.0268,
+      0.0268,
+      0.0268
+    ],
+    "dpo_days": [
+      62.0,
+      62.5,
+      63.0,
+      63.5,
+      64.0
+    ],
+    "deferred_rev_pct_rev": [
+      0.0461,
+      0.0481,
+      0.0501,
+      0.0521,
+      0.0541
+    ],
+    "accrued_pct_opex": [
+      0.206,
+      0.206,
+      0.206,
+      0.206,
+      0.206
+    ],
+    "tax_mode": "step_change",
+    "tax_rates": [
+      0.19,
+      0.19,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "company_name": "Aurelia Surgical Technologies",
+  "ticker_alias": "ASTX",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "multi_segment",
+  "fx_curve": {
+    "foreign_currency": "EUR",
+    "hist_usd_per_fx": [
+      1.06,
+      1.07,
+      1.08
+    ],
+    "forecast_usd_per_fx": [
+      1.07,
+      1.06,
+      1.05,
+      1.04,
+      1.03
+    ]
+  },
+  "segments": [
+    {
+      "name": "Orthopedic Implants",
+      "currency": "USD",
+      "hist_revenue_local": [
+        7869.68,
+        8486.54,
+        9429.08
+      ],
+      "forecast_growth_local": [
+        0.0765,
+        0.061,
+        0.0582,
+        0.0467,
+        0.0361
+      ],
+      "forecast_gm": [
+        0.602,
+        0.604,
+        0.606,
+        0.608,
+        0.61
+      ],
+      "hist_gm": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    {
+      "name": "Neurotechnology & Spine",
+      "currency": "USD",
+      "hist_revenue_local": [
+        5816.72,
+        6272.66,
+        6969.32
+      ],
+      "forecast_growth_local": [
+        0.0892,
+        0.0764,
+        0.0663,
+        0.0625,
+        0.0477
+      ],
+      "forecast_gm": [
+        0.672,
+        0.674,
+        0.676,
+        0.678,
+        0.68
+      ],
+      "hist_gm": [
+        0.67,
+        0.67,
+        0.67
+      ]
+    },
+    {
+      "name": "EMEA MedTech",
+      "currency": "EUR",
+      "hist_revenue_local": [
+        3227.92,
+        3448.41,
+        3795.93
+      ],
+      "forecast_growth_local": [
+        0.1037,
+        0.0914,
+        0.0889,
+        0.077,
+        0.07
+      ],
+      "forecast_gm": [
+        0.662,
+        0.664,
+        0.666,
+        0.668,
+        0.67
+      ],
+      "hist_gm": [
+        0.66,
+        0.66,
+        0.66
+      ]
+    }
+  ],
+  "drivers": null,
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.3439,
+      0.3409,
+      0.3379,
+      0.3349,
+      0.3319
+    ],
+    "rd_pct_rev": [
+      0.075,
+      0.074,
+      0.073,
+      0.072,
+      0.071
+    ],
+    "sbc_pct_rev": [
+      0.015,
+      0.012,
+      0.009,
+      0.006,
+      0.005
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.042,
+      0.04,
+      0.038,
+      0.036,
+      0.034
+    ],
+    "da_mode": "pct_of_rev",
+    "da_pct_rev": [
+      0.06,
+      0.06,
+      0.06,
+      0.06,
+      0.06
+    ],
+    "existing_ppe_da_schedule": null,
+    "new_capex_useful_life_years": null,
+    "capex_first_year_dep_factor": 1.0,
+    "dso_days": [
+      68.0,
+      67.5,
+      67.0,
+      66.5,
+      66.0
+    ],
+    "dio_days": [
+      145.0,
+      144.2,
+      143.4,
+      142.6,
+      141.8
+    ],
+    "prepaid_pct_rev": [
+      0.022,
+      0.022,
+      0.022,
+      0.022,
+      0.022
+    ],
+    "dpo_days": [
+      41.1,
+      41.6,
+      42.1,
+      42.6,
+      43.1
+    ],
+    "deferred_rev_pct_rev": [
+      0.0337,
+      0.0357,
+      0.0377,
+      0.0397,
+      0.0417
+    ],
+    "accrued_pct_opex": [
+      0.2027,
+      0.2027,
+      0.2027,
+      0.2027,
+      0.2027
+    ],
+    "tax_mode": "step_change",
+    "tax_rates": [
+      0.19,
+      0.19,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "valuation_date": "2025-06-30",
+  "stub_fraction": 0.5,
+  "discounting_convention": "mid_year",
+  "peer_beta_aggregation": "mean",
+  "risk_free_rate": 0.04,
+  "equity_risk_premium": 0.0509,
+  "size_premium": 0.006,
+  "country_risk_premium": 0.0066,
+  "target_equity_weight": 0.7,
+  "target_debt_weight": 0.25,
+  "target_preferred_weight": 0.05,
+  "preferred_cost_of_capital": 0.0774,
+  "marginal_tax_rate": 0.21,
+  "debt_tranches": [
+    {
+      "tranche_name": "Revolving Credit Facility & Short-Term Debt",
+      "principal": 4588.8,
+      "coupon_rate": 0.0589,
+      "market_ytm": 0.067,
+      "maturity_year": 2026,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Senior Secured Term Loan A",
+      "principal": 14831.3,
+      "coupon_rate": 0.0613,
+      "market_ytm": 0.0593,
+      "maturity_year": 2028,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Senior Unsecured Notes",
+      "principal": 18127.1,
+      "coupon_rate": 0.0665,
+      "market_ytm": 0.0759,
+      "maturity_year": 2031,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Finance Lease Obligations",
+      "principal": 3929.0,
+      "coupon_rate": 0.0544,
+      "market_ytm": 0.0571,
+      "maturity_year": 2029,
+      "is_convertible": false,
+      "conversion_price": null
+    }
+  ],
+  "basic_shares_m": 963.1,
+  "rsu_shares_m": 21.02,
+  "option_tranches": [
+    {
+      "tranche_name": "Tranche A (2020 Grant)",
+      "shares_m": 22.91,
+      "strike_price": 61.25
+    },
+    {
+      "tranche_name": "Tranche B (2022 Grant)",
+      "shares_m": 17.29,
+      "strike_price": 91.87
+    },
+    {
+      "tranche_name": "Tranche C (2024 Grant)",
+      "shares_m": 16.15,
+      "strike_price": 181.18
+    }
+  ],
+  "terminal_value": {
+    "tv_mode": "blended_ebitda",
+    "tv_pgm_weight": 0.4,
+    "terminal_growth_rate": 0.0275,
+    "exit_multiple": 10.7
+  },
+  "sensitivity": {
+    "row_wacc_offsets": [
+      -0.01,
+      -0.005,
+      0.0,
+      0.005,
+      0.01
+    ],
+    "col_param": "exit_multiple",
+    "col_values": [
+      9.7,
+      10.2,
+      10.7,
+      11.2,
+      11.7
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+year,revenue,cogs,gross_profit,sga_reported,rd_reported,one_time_restructuring,sbc_memo,ebitda_reported,da,ebit_reported,interest_expense,ebt,income_tax,net_income
+FY2022,1219.3,391.22,828.08,485.12,330.77,0.0,182.89,12.19,79.25,-67.06,14.26,-81.32,0.0,-81.32
+FY2023,2065.7,674.84,1390.86,802.43,547.11,0.0,309.85,41.32,134.27,-92.95,15.23,-108.18,0.0,-108.18
+FY2024,2806.5,898.08,1908.42,1084.67,739.55,0.0,420.97,84.2,182.42,-98.22,16.2,-114.42,0.0,-114.42

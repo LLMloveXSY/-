@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Harbor run artifacts & large logs
+jobs/
+.harbor/
+
+# Local caches & secrets
+.env
+.env.*
+*.log
+generator/cache/sec/
+generator/cache/raw_sec/*.tmp

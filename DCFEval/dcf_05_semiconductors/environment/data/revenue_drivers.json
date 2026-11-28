@@ -1,0 +1,199 @@
+{
+  "company_name": "Kestrel Wafer Systems Inc.",
+  "ticker_alias": "KWSI",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "multi_segment",
+  "fx_curve": null,
+  "segments": [
+    {
+      "name": "Etch & Deposition",
+      "currency": "USD",
+      "hist_revenue_local": [
+        10608.98,
+        11861.1,
+        12197.82
+      ],
+      "forecast_growth_local": [
+        0.076,
+        0.0621,
+        0.0508,
+        0.0418,
+        0.0328
+      ],
+      "forecast_gm": [
+        0.442,
+        0.444,
+        0.446,
+        0.448,
+        0.45
+      ],
+      "hist_gm": [
+        0.44,
+        0.44,
+        0.44
+      ]
+    },
+    {
+      "name": "Metrology & Inspection",
+      "currency": "USD",
+      "hist_revenue_local": [
+        7841.42,
+        8766.9,
+        9015.78
+      ],
+      "forecast_growth_local": [
+        0.0922,
+        0.0792,
+        0.0734,
+        0.0555,
+        0.0542
+      ],
+      "forecast_gm": [
+        0.512,
+        0.514,
+        0.516,
+        0.518,
+        0.52
+      ],
+      "hist_gm": [
+        0.51,
+        0.51,
+        0.51
+      ]
+    },
+    {
+      "name": "Global Services",
+      "currency": "USD",
+      "hist_revenue_local": [
+        4612.6,
+        5157.0,
+        5303.4
+      ],
+      "forecast_growth_local": [
+        0.1005,
+        0.0923,
+        0.086,
+        0.0774,
+        0.0661
+      ],
+      "forecast_gm": [
+        0.502,
+        0.504,
+        0.506,
+        0.508,
+        0.51
+      ],
+      "hist_gm": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "drivers": null,
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.087,
+      0.084,
+      0.081,
+      0.078,
+      0.075
+    ],
+    "rd_pct_rev": [
+      0.12,
+      0.119,
+      0.118,
+      0.117,
+      0.116
+    ],
+    "sbc_pct_rev": [
+      0.025,
+      0.022,
+      0.019,
+      0.016,
+      0.013
+    ],
+    "sbc_mode": "real_expense",
+    "capex_pct_rev": [
+      0.06,
+      0.058,
+      0.056,
+      0.054,
+      0.052
+    ],
+    "da_mode": "ppe_waterfall",
+    "da_pct_rev": null,
+    "existing_ppe_da_schedule": [
+      1170.99,
+      1018.26,
+      865.52,
+      712.78,
+      560.04
+    ],
+    "new_capex_useful_life_years": 8,
+    "capex_first_year_dep_factor": 0.5,
+    "dso_days": [
+      71.1,
+      70.6,
+      70.1,
+      69.6,
+      69.1
+    ],
+    "dio_days": [
+      125.0,
+      124.2,
+      123.4,
+      122.6,
+      121.8
+    ],
+    "prepaid_pct_rev": [
+      0.0187,
+      0.0187,
+      0.0187,
+      0.0187,
+      0.0187
+    ],
+    "dpo_days": [
+      45.0,
+      45.5,
+      46.0,
+      46.5,
+      47.0
+    ],
+    "deferred_rev_pct_rev": [
+      0.0796,
+      0.0816,
+      0.0836,
+      0.0856,
+      0.0876
+    ],
+    "accrued_pct_opex": [
+      0.2041,
+      0.2041,
+      0.2041,
+      0.2041,
+      0.2041
+    ],
+    "tax_mode": "flat",
+    "tax_rates": [
+      0.22,
+      0.22,
+      0.22,
+      0.22,
+      0.22
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

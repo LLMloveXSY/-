@@ -1,0 +1,1041 @@
+{
+  "task_id": "dcf_05_semiconductors",
+  "difficulty": "hard",
+  "summary_sheet": "Summary",
+  "peer_unlevered_beta": 1.0380511684281484,
+  "relevered_beta": 1.3850568447312723,
+  "cost_of_equity": 0.1228557117273169,
+  "pretax_cost_of_debt": 0.062399077409450845,
+  "aftertax_cost_of_debt": 0.04867128037937166,
+  "wacc": 0.10060038232293332,
+  "revenue": [
+    28808.280936000003,
+    30941.9185085292,
+    32978.33955361856,
+    34759.580375194884,
+    36405.74294028673
+  ],
+  "gross_profit": [
+    13772.736119832,
+    14864.601662715871,
+    15922.225868994921,
+    16862.646412790342,
+    17748.201816519777
+  ],
+  "ebitda": [
+    7809.421966079999,
+    8583.392205484444,
+    9359.536297824827,
+    10084.52823962734,
+    10794.704914925012
+  ],
+  "da": [
+    1279.02105351,
+    1346.4865616134184,
+    1421.3352046445016,
+    1501.3329768484496,
+    1584.225225170664
+  ],
+  "ebit": [
+    6530.4009125699995,
+    7236.905643871026,
+    7938.201093180325,
+    8583.19526277889,
+    9210.47968975435
+  ],
+  "nol_used": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nol_ending": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cash_taxes": [
+    1436.6882007653999,
+    1592.1192416516258,
+    1746.4042404996715,
+    1888.302957811356,
+    2026.3055317459568
+  ],
+  "nopat": [
+    5093.712711804599,
+    5644.7864022194,
+    6191.7968526806535,
+    6694.892304967534,
+    7184.174158008393
+  ],
+  "sbc": [
+    720.2070234000001,
+    680.7222071876424,
+    626.5884515187527,
+    556.1532860031182,
+    473.27465822372744
+  ],
+  "capex": [
+    1728.49685616,
+    1794.6312734946937,
+    1846.7870150026397,
+    1877.0173402605237,
+    1893.0986328949098
+  ],
+  "nwc_base_fy2024": 5436.160000000001,
+  "nwc": [
+    5935.620422471719,
+    6223.222263175235,
+    6470.739730805383,
+    6650.686506229631,
+    6788.109328679794
+  ],
+  "delta_nwc": [
+    499.46042247171863,
+    287.60184070351534,
+    247.51746763014853,
+    179.9467754242478,
+    137.42282245016304
+  ],
+  "ufcf_full_year": [
+    4144.77648668288,
+    4909.03984963461,
+    5518.827574692366,
+    6139.261166131212,
+    6737.877927833985
+  ],
+  "ufcf_discounted_cf": [
+    4144.77648668288,
+    4909.03984963461,
+    5518.827574692366,
+    6139.261166131212,
+    6737.877927833985
+  ],
+  "discount_periods": [
+    0.5,
+    1.5,
+    2.5,
+    3.5,
+    4.5
+  ],
+  "pv_ufcf_by_year": [
+    3950.8112873431883,
+    4251.596770926916,
+    4342.828479804319,
+    4389.472182573663,
+    4377.132279521147
+  ],
+  "sum_pv_ufcf": 21311.841000169232,
+  "tv_pgm": 88213.14283358162,
+  "tv_exit_multiple": 121980.16553865265,
+  "tv_blended": 101719.95191561003,
+  "tv_discount_period": 5.0,
+  "pv_tv": 62988.00445205391,
+  "enterprise_value": 84299.84545222315,
+  "unrestricted_cash_and_ms": 6594.1900000000005,
+  "equity_method_investments": 1710.1,
+  "total_debt_in_bridge": 6579.3,
+  "preferred_stock": 0.0,
+  "non_controlling_interest": 0.0,
+  "aftertax_unfunded_pension": 0.0,
+  "convertible_converted": false,
+  "equity_value": 86024.83545222315,
+  "diluted_shares_m": 1402.1188882302201,
+  "implied_share_price": 61.35345310183023,
+  "sensitivity_grid": [
+    [
+      65.26415636226344,
+      66.22890141092803,
+      67.26447903172783,
+      68.37898741360931,
+      69.58180812743339
+    ],
+    [
+      62.42358699541513,
+      63.251559642719016,
+      64.13616486983942,
+      65.08341885310067,
+      66.10022119651425
+    ],
+    [
+      59.87415050863752,
+      60.59085987632239,
+      61.35345310183023,
+      62.16648213216313,
+      63.035121612434644
+    ],
+    [
+      57.568245383226746,
+      58.19335419891973,
+      58.85607468367,
+      59.559906666011884,
+      60.30879809373726
+    ],
+    [
+      55.46841781569951,
+      56.01731256027879,
+      56.5973589712928,
+      57.21128644657737,
+      57.86215282985031
+    ]
+  ],
+  "cell_map": {
+    "C5": {
+      "key": "peer_unlevered_beta",
+      "block": "wacc",
+      "value": 1.0380511684281484,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "C6": {
+      "key": "relevered_beta",
+      "block": "wacc",
+      "value": 1.3850568447312723,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "C7": {
+      "key": "cost_of_equity",
+      "block": "wacc",
+      "value": 0.1228557117273169,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "C8": {
+      "key": "pretax_cost_of_debt",
+      "block": "wacc",
+      "value": 0.062399077409450845,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "C9": {
+      "key": "aftertax_cost_of_debt",
+      "block": "wacc",
+      "value": 0.04867128037937166,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "C10": {
+      "key": "wacc",
+      "block": "wacc",
+      "value": 0.10060038232293332,
+      "is_rate": true,
+      "require_formula": true
+    },
+    "B24": {
+      "key": "nwc_base_fy2024",
+      "block": "cashflow",
+      "value": 5436.160000000001,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C14": {
+      "key": "revenue_y1",
+      "block": "projections",
+      "value": 28808.280936000003,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C15": {
+      "key": "gross_profit_y1",
+      "block": "projections",
+      "value": 13772.736119832,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C16": {
+      "key": "ebitda_y1",
+      "block": "projections",
+      "value": 7809.421966079999,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C17": {
+      "key": "da_y1",
+      "block": "cashflow",
+      "value": 1279.02105351,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C18": {
+      "key": "ebit_y1",
+      "block": "projections",
+      "value": 6530.4009125699995,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C19": {
+      "key": "nol_used_y1",
+      "block": "cashflow",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C20": {
+      "key": "cash_taxes_y1",
+      "block": "cashflow",
+      "value": 1436.6882007653999,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C21": {
+      "key": "nopat_y1",
+      "block": "projections",
+      "value": 5093.712711804599,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C22": {
+      "key": "sbc_y1",
+      "block": "cashflow",
+      "value": 720.2070234000001,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C23": {
+      "key": "capex_y1",
+      "block": "cashflow",
+      "value": 1728.49685616,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C24": {
+      "key": "nwc_y1",
+      "block": "cashflow",
+      "value": 5935.620422471719,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C25": {
+      "key": "delta_nwc_y1",
+      "block": "cashflow",
+      "value": 499.46042247171863,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C26": {
+      "key": "ufcf_full_year_y1",
+      "block": "cashflow",
+      "value": 4144.77648668288,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C27": {
+      "key": "ufcf_discounted_cf_y1",
+      "block": "valuation",
+      "value": 4144.77648668288,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C28": {
+      "key": "pv_ufcf_y1",
+      "block": "valuation",
+      "value": 3950.8112873431883,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D14": {
+      "key": "revenue_y2",
+      "block": "projections",
+      "value": 30941.9185085292,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D15": {
+      "key": "gross_profit_y2",
+      "block": "projections",
+      "value": 14864.601662715871,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D16": {
+      "key": "ebitda_y2",
+      "block": "projections",
+      "value": 8583.392205484444,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D17": {
+      "key": "da_y2",
+      "block": "cashflow",
+      "value": 1346.4865616134184,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D18": {
+      "key": "ebit_y2",
+      "block": "projections",
+      "value": 7236.905643871026,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D19": {
+      "key": "nol_used_y2",
+      "block": "cashflow",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D20": {
+      "key": "cash_taxes_y2",
+      "block": "cashflow",
+      "value": 1592.1192416516258,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D21": {
+      "key": "nopat_y2",
+      "block": "projections",
+      "value": 5644.7864022194,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D22": {
+      "key": "sbc_y2",
+      "block": "cashflow",
+      "value": 680.7222071876424,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D23": {
+      "key": "capex_y2",
+      "block": "cashflow",
+      "value": 1794.6312734946937,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D24": {
+      "key": "nwc_y2",
+      "block": "cashflow",
+      "value": 6223.222263175235,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D25": {
+      "key": "delta_nwc_y2",
+      "block": "cashflow",
+      "value": 287.60184070351534,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D26": {
+      "key": "ufcf_full_year_y2",
+      "block": "cashflow",
+      "value": 4909.03984963461,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D27": {
+      "key": "ufcf_discounted_cf_y2",
+      "block": "valuation",
+      "value": 4909.03984963461,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D28": {
+      "key": "pv_ufcf_y2",
+      "block": "valuation",
+      "value": 4251.596770926916,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E14": {
+      "key": "revenue_y3",
+      "block": "projections",
+      "value": 32978.33955361856,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E15": {
+      "key": "gross_profit_y3",
+      "block": "projections",
+      "value": 15922.225868994921,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E16": {
+      "key": "ebitda_y3",
+      "block": "projections",
+      "value": 9359.536297824827,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E17": {
+      "key": "da_y3",
+      "block": "cashflow",
+      "value": 1421.3352046445016,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E18": {
+      "key": "ebit_y3",
+      "block": "projections",
+      "value": 7938.201093180325,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E19": {
+      "key": "nol_used_y3",
+      "block": "cashflow",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E20": {
+      "key": "cash_taxes_y3",
+      "block": "cashflow",
+      "value": 1746.4042404996715,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E21": {
+      "key": "nopat_y3",
+      "block": "projections",
+      "value": 6191.7968526806535,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E22": {
+      "key": "sbc_y3",
+      "block": "cashflow",
+      "value": 626.5884515187527,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E23": {
+      "key": "capex_y3",
+      "block": "cashflow",
+      "value": 1846.7870150026397,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E24": {
+      "key": "nwc_y3",
+      "block": "cashflow",
+      "value": 6470.739730805383,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E25": {
+      "key": "delta_nwc_y3",
+      "block": "cashflow",
+      "value": 247.51746763014853,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E26": {
+      "key": "ufcf_full_year_y3",
+      "block": "cashflow",
+      "value": 5518.827574692366,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E27": {
+      "key": "ufcf_discounted_cf_y3",
+      "block": "valuation",
+      "value": 5518.827574692366,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E28": {
+      "key": "pv_ufcf_y3",
+      "block": "valuation",
+      "value": 4342.828479804319,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F14": {
+      "key": "revenue_y4",
+      "block": "projections",
+      "value": 34759.580375194884,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F15": {
+      "key": "gross_profit_y4",
+      "block": "projections",
+      "value": 16862.646412790342,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F16": {
+      "key": "ebitda_y4",
+      "block": "projections",
+      "value": 10084.52823962734,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F17": {
+      "key": "da_y4",
+      "block": "cashflow",
+      "value": 1501.3329768484496,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F18": {
+      "key": "ebit_y4",
+      "block": "projections",
+      "value": 8583.19526277889,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F19": {
+      "key": "nol_used_y4",
+      "block": "cashflow",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F20": {
+      "key": "cash_taxes_y4",
+      "block": "cashflow",
+      "value": 1888.302957811356,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F21": {
+      "key": "nopat_y4",
+      "block": "projections",
+      "value": 6694.892304967534,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F22": {
+      "key": "sbc_y4",
+      "block": "cashflow",
+      "value": 556.1532860031182,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F23": {
+      "key": "capex_y4",
+      "block": "cashflow",
+      "value": 1877.0173402605237,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F24": {
+      "key": "nwc_y4",
+      "block": "cashflow",
+      "value": 6650.686506229631,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F25": {
+      "key": "delta_nwc_y4",
+      "block": "cashflow",
+      "value": 179.9467754242478,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F26": {
+      "key": "ufcf_full_year_y4",
+      "block": "cashflow",
+      "value": 6139.261166131212,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F27": {
+      "key": "ufcf_discounted_cf_y4",
+      "block": "valuation",
+      "value": 6139.261166131212,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F28": {
+      "key": "pv_ufcf_y4",
+      "block": "valuation",
+      "value": 4389.472182573663,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G14": {
+      "key": "revenue_y5",
+      "block": "projections",
+      "value": 36405.74294028673,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G15": {
+      "key": "gross_profit_y5",
+      "block": "projections",
+      "value": 17748.201816519777,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G16": {
+      "key": "ebitda_y5",
+      "block": "projections",
+      "value": 10794.704914925012,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G17": {
+      "key": "da_y5",
+      "block": "cashflow",
+      "value": 1584.225225170664,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G18": {
+      "key": "ebit_y5",
+      "block": "projections",
+      "value": 9210.47968975435,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G19": {
+      "key": "nol_used_y5",
+      "block": "cashflow",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G20": {
+      "key": "cash_taxes_y5",
+      "block": "cashflow",
+      "value": 2026.3055317459568,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G21": {
+      "key": "nopat_y5",
+      "block": "projections",
+      "value": 7184.174158008393,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G22": {
+      "key": "sbc_y5",
+      "block": "cashflow",
+      "value": 473.27465822372744,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G23": {
+      "key": "capex_y5",
+      "block": "cashflow",
+      "value": 1893.0986328949098,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G24": {
+      "key": "nwc_y5",
+      "block": "cashflow",
+      "value": 6788.109328679794,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G25": {
+      "key": "delta_nwc_y5",
+      "block": "cashflow",
+      "value": 137.42282245016304,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G26": {
+      "key": "ufcf_full_year_y5",
+      "block": "cashflow",
+      "value": 6737.877927833985,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G27": {
+      "key": "ufcf_discounted_cf_y5",
+      "block": "valuation",
+      "value": 6737.877927833985,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G28": {
+      "key": "pv_ufcf_y5",
+      "block": "valuation",
+      "value": 4377.132279521147,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C31": {
+      "key": "sum_pv_ufcf",
+      "block": "valuation",
+      "value": 21311.841000169232,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C32": {
+      "key": "tv_pgm",
+      "block": "valuation",
+      "value": 88213.14283358162,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C33": {
+      "key": "tv_exit_multiple",
+      "block": "valuation",
+      "value": 121980.16553865265,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C34": {
+      "key": "tv_blended",
+      "block": "valuation",
+      "value": 101719.95191561003,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C35": {
+      "key": "pv_tv",
+      "block": "valuation",
+      "value": 62988.00445205391,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C36": {
+      "key": "enterprise_value",
+      "block": "valuation",
+      "value": 84299.84545222315,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C37": {
+      "key": "unrestricted_cash_and_ms",
+      "block": "bridge",
+      "value": 6594.1900000000005,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C38": {
+      "key": "equity_method_investments",
+      "block": "bridge",
+      "value": 1710.1,
+      "is_rate": false,
+      "require_formula": false
+    },
+    "C39": {
+      "key": "total_debt_in_bridge",
+      "block": "bridge",
+      "value": 6579.3,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C40": {
+      "key": "preferred_stock",
+      "block": "bridge",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": false
+    },
+    "C41": {
+      "key": "non_controlling_interest",
+      "block": "bridge",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": false
+    },
+    "C42": {
+      "key": "aftertax_unfunded_pension",
+      "block": "bridge",
+      "value": 0.0,
+      "is_rate": false,
+      "require_formula": false
+    },
+    "C43": {
+      "key": "equity_value",
+      "block": "bridge",
+      "value": 86024.83545222315,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C44": {
+      "key": "diluted_shares_m",
+      "block": "bridge",
+      "value": 1402.1188882302201,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C45": {
+      "key": "implied_share_price",
+      "block": "bridge",
+      "value": 61.35345310183023,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C49": {
+      "key": "sens_r1_c1",
+      "block": "sensitivity",
+      "value": 65.26415636226344,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D49": {
+      "key": "sens_r1_c2",
+      "block": "sensitivity",
+      "value": 66.22890141092803,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E49": {
+      "key": "sens_r1_c3",
+      "block": "sensitivity",
+      "value": 67.26447903172783,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F49": {
+      "key": "sens_r1_c4",
+      "block": "sensitivity",
+      "value": 68.37898741360931,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G49": {
+      "key": "sens_r1_c5",
+      "block": "sensitivity",
+      "value": 69.58180812743339,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C50": {
+      "key": "sens_r2_c1",
+      "block": "sensitivity",
+      "value": 62.42358699541513,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D50": {
+      "key": "sens_r2_c2",
+      "block": "sensitivity",
+      "value": 63.251559642719016,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E50": {
+      "key": "sens_r2_c3",
+      "block": "sensitivity",
+      "value": 64.13616486983942,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F50": {
+      "key": "sens_r2_c4",
+      "block": "sensitivity",
+      "value": 65.08341885310067,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G50": {
+      "key": "sens_r2_c5",
+      "block": "sensitivity",
+      "value": 66.10022119651425,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C51": {
+      "key": "sens_r3_c1",
+      "block": "sensitivity",
+      "value": 59.87415050863752,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D51": {
+      "key": "sens_r3_c2",
+      "block": "sensitivity",
+      "value": 60.59085987632239,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E51": {
+      "key": "sens_r3_c3",
+      "block": "sensitivity",
+      "value": 61.35345310183023,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F51": {
+      "key": "sens_r3_c4",
+      "block": "sensitivity",
+      "value": 62.16648213216313,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G51": {
+      "key": "sens_r3_c5",
+      "block": "sensitivity",
+      "value": 63.035121612434644,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C52": {
+      "key": "sens_r4_c1",
+      "block": "sensitivity",
+      "value": 57.568245383226746,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D52": {
+      "key": "sens_r4_c2",
+      "block": "sensitivity",
+      "value": 58.19335419891973,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E52": {
+      "key": "sens_r4_c3",
+      "block": "sensitivity",
+      "value": 58.85607468367,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F52": {
+      "key": "sens_r4_c4",
+      "block": "sensitivity",
+      "value": 59.559906666011884,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G52": {
+      "key": "sens_r4_c5",
+      "block": "sensitivity",
+      "value": 60.30879809373726,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "C53": {
+      "key": "sens_r5_c1",
+      "block": "sensitivity",
+      "value": 55.46841781569951,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "D53": {
+      "key": "sens_r5_c2",
+      "block": "sensitivity",
+      "value": 56.01731256027879,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "E53": {
+      "key": "sens_r5_c3",
+      "block": "sensitivity",
+      "value": 56.5973589712928,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "F53": {
+      "key": "sens_r5_c4",
+      "block": "sensitivity",
+      "value": 57.21128644657737,
+      "is_rate": false,
+      "require_formula": true
+    },
+    "G53": {
+      "key": "sens_r5_c5",
+      "block": "sensitivity",
+      "value": 57.86215282985031,
+      "is_rate": false,
+      "require_formula": true
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "company_name": "Atlas Fiber & Hyperscale REIT-OpCo",
+  "ticker_alias": "AFHO",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "multi_segment",
+  "fx_curve": {
+    "foreign_currency": "GBP",
+    "hist_usd_per_fx": [
+      1.24,
+      1.25,
+      1.26
+    ],
+    "forecast_usd_per_fx": [
+      1.25,
+      1.24,
+      1.23,
+      1.22,
+      1.21
+    ]
+  },
+  "segments": [
+    {
+      "name": "Macro Towers US",
+      "currency": "USD",
+      "hist_revenue_local": [
+        272.54,
+        319.47,
+        283.97
+      ],
+      "forecast_growth_local": [
+        0.0917,
+        0.0838,
+        0.0655,
+        0.053,
+        0.0494
+      ],
+      "forecast_gm": [
+        0.6663,
+        0.6683,
+        0.6703,
+        0.6723,
+        0.6743
+      ],
+      "hist_gm": [
+        0.6643,
+        0.6643,
+        0.6643
+      ]
+    },
+    {
+      "name": "Hyperscale Data Centers",
+      "currency": "USD",
+      "hist_revenue_local": [
+        193.64,
+        226.99,
+        201.77
+      ],
+      "forecast_growth_local": [
+        0.1134,
+        0.0918,
+        0.0881,
+        0.0715,
+        0.0567
+      ],
+      "forecast_gm": [
+        0.7363,
+        0.7383,
+        0.7403,
+        0.7423,
+        0.7443
+      ],
+      "hist_gm": [
+        0.7343,
+        0.7343,
+        0.7343
+      ]
+    },
+    {
+      "name": "Fiber Backhaul",
+      "currency": "USD",
+      "hist_revenue_local": [
+        143.44,
+        168.14,
+        149.46
+      ],
+      "forecast_growth_local": [
+        0.1274,
+        0.114,
+        0.1004,
+        0.0871,
+        0.0747
+      ],
+      "forecast_gm": [
+        0.7263,
+        0.7283,
+        0.7303,
+        0.7323,
+        0.7343
+      ],
+      "hist_gm": [
+        0.7243,
+        0.7243,
+        0.7243
+      ]
+    },
+    {
+      "name": "UK & EMEA Towers",
+      "currency": "GBP",
+      "hist_revenue_local": [
+        86.76,
+        100.88,
+        88.96
+      ],
+      "forecast_growth_local": [
+        0.1398,
+        0.1261,
+        0.1193,
+        0.1012,
+        0.0944
+      ],
+      "forecast_gm": [
+        0.7163,
+        0.7183,
+        0.7203,
+        0.7223,
+        0.7243
+      ],
+      "hist_gm": [
+        0.7143,
+        0.7143,
+        0.7143
+      ]
+    }
+  ],
+  "drivers": null,
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.137,
+      0.134,
+      0.131,
+      0.128,
+      0.125
+    ],
+    "rd_pct_rev": [
+      0.0239,
+      0.0229,
+      0.0219,
+      0.0209,
+      0.0199
+    ],
+    "sbc_pct_rev": [
+      0.02,
+      0.017,
+      0.014,
+      0.011,
+      0.008
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.18,
+      0.178,
+      0.176,
+      0.174,
+      0.172
+    ],
+    "da_mode": "ppe_waterfall",
+    "da_pct_rev": null,
+    "existing_ppe_da_schedule": [
+      134.06,
+      116.58,
+      99.09,
+      81.6,
+      64.12
+    ],
+    "new_capex_useful_life_years": 7,
+    "capex_first_year_dep_factor": 0.5,
+    "dso_days": [
+      44.0,
+      43.5,
+      43.0,
+      42.5,
+      42.0
+    ],
+    "dio_days": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prepaid_pct_rev": [
+      0.0194,
+      0.0194,
+      0.0194,
+      0.0194,
+      0.0194
+    ],
+    "dpo_days": [
+      64.0,
+      64.5,
+      65.0,
+      65.5,
+      66.0
+    ],
+    "deferred_rev_pct_rev": [
+      0.0714,
+      0.0734,
+      0.0754,
+      0.0774,
+      0.0794
+    ],
+    "accrued_pct_opex": [
+      0.1947,
+      0.1947,
+      0.1947,
+      0.1947,
+      0.1947
+    ],
+    "tax_mode": "step_change",
+    "tax_rates": [
+      0.18,
+      0.18,
+      0.24,
+      0.24,
+      0.24
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

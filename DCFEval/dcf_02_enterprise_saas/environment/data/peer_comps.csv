@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Enterprise Corp.,P1EN,1.28,30907.2,13292.5,1323.8,0.24
+Beta Enterprise Corp.,P2EN,1.27,20922.7,3636.7,3482.4,0.25
+Gamma Enterprise Corp.,P3EN,1.35,6209.4,2248.0,1009.9,0.24
+Delta Enterprise Corp.,P4EN,1.16,9350.3,2451.6,380.7,0.19
+Omega Enterprise Corp.,P5EN,1.29,27984.2,14184.2,2974.3,0.19

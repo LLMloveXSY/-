@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Telecom Corp.,P1TE,0.78,27547.6,8123.2,1786.8,0.25
+Beta Telecom Corp.,P2TE,0.84,34896.7,13760.5,4914.1,0.24
+Gamma Telecom Corp.,P3TE,0.96,36455.2,7528.3,6353.7,0.21
+Delta Telecom Corp.,P4TE,0.8,34273.4,19022.8,5825.2,0.24
+Omega Telecom Corp.,P5TE,0.93,24425.0,6991.2,2526.4,0.21

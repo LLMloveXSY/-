@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Semiconductors Corp.,P1SE,1.54,34408.3,22177.8,5871.6,0.21
+Beta Semiconductors Corp.,P2SE,1.47,21003.2,11653.0,3398.7,0.25
+Gamma Semiconductors Corp.,P3SE,1.49,17623.9,8590.3,2786.1,0.25
+Delta Semiconductors Corp.,P4SE,1.53,5700.5,1565.4,302.3,0.21
+Omega Semiconductors Corp.,P5SE,1.34,20703.3,8373.9,2361.1,0.22

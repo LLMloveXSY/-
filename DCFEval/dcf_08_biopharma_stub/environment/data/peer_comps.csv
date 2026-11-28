@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Biopharma Corp.,P1BI,0.98,27135.3,7390.6,4584.3,0.24
+Beta Biopharma Corp.,P2BI,1.1,18386.7,7512.1,1795.3,0.24
+Gamma Biopharma Corp.,P3BI,1.14,7700.7,4238.6,597.9,0.22
+Delta Biopharma Corp.,P4BI,1.05,20984.7,4835.2,2402.1,0.22
+Omega Biopharma Corp.,P5BI,1.05,23225.3,12237.7,3775.3,0.23

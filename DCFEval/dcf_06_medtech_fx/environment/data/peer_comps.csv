@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Medical Corp.,P1ME,0.95,17683.1,9388.3,3105.9,0.22
+Beta Medical Corp.,P2ME,0.94,29593.4,5120.4,3989.2,0.24
+Gamma Medical Corp.,P3ME,1.14,30207.5,12681.8,2837.5,0.21
+Delta Medical Corp.,P4ME,0.96,27264.3,15470.5,2437.3,0.23
+Omega Medical Corp.,P5ME,0.91,23669.3,14835.4,1892.0,0.25

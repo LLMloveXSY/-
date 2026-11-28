@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Consumer Corp.,P1CO,0.74,32446.0,5781.3,1686.5,0.21
+Beta Consumer Corp.,P2CO,0.85,25386.2,13840.0,1377.9,0.23
+Gamma Consumer Corp.,P3CO,0.8,39097.1,16745.0,5621.4,0.24
+Delta Consumer Corp.,P4CO,0.83,24653.6,3862.9,2900.8,0.22
+Omega Consumer Corp.,P5CO,0.78,17974.5,9226.6,2937.0,0.23

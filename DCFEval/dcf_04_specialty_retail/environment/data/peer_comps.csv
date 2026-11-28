@@ -1,0 +1,6 @@
+peer_name,ticker,equity_beta,market_cap,total_debt,cash,tax_rate
+Alpha Specialty Corp.,P1SP,1.05,32723.6,13392.5,5471.6,0.24
+Beta Specialty Corp.,P2SP,1.11,10404.7,2571.1,686.6,0.21
+Gamma Specialty Corp.,P3SP,1.19,14384.6,8872.7,2140.5,0.19
+Delta Specialty Corp.,P4SP,1.14,38330.1,24234.9,5403.4,0.21
+Omega Specialty Corp.,P5SP,0.96,20578.5,3283.7,1321.7,0.19

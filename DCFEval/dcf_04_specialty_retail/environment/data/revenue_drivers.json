@@ -1,0 +1,148 @@
+{
+  "company_name": "Crestline Home Retail Holdings",
+  "ticker_alias": "CLHR",
+  "historical_years": [
+    "FY2022",
+    "FY2023",
+    "FY2024"
+  ],
+  "forecast_years": [
+    "FY2025E",
+    "FY2026E",
+    "FY2027E",
+    "FY2028E",
+    "FY2029E"
+  ],
+  "revenue_mode": "store_sssg",
+  "fx_curve": null,
+  "segments": null,
+  "drivers": {
+    "mode": "store_sssg",
+    "base_customers_k": null,
+    "annual_new_customers_k": null,
+    "annual_nrr": null,
+    "new_customer_arpu_usd": null,
+    "base_volume_m": null,
+    "volume_growth": null,
+    "base_asp_usd": null,
+    "asp_growth": null,
+    "base_ending_stores": 1090,
+    "net_new_stores": [
+      45,
+      48,
+      50,
+      42,
+      35
+    ],
+    "base_rev_per_store_m": 22.9358,
+    "sssg_rates": [
+      0.042,
+      0.038,
+      0.034,
+      0.03,
+      0.026
+    ],
+    "forecast_gm": [
+      0.353,
+      0.356,
+      0.359,
+      0.362,
+      0.365
+    ],
+    "fx_secondary_segment": null
+  },
+  "operating_assumptions": {
+    "sga_pct_rev": [
+      0.177,
+      0.174,
+      0.171,
+      0.168,
+      0.165
+    ],
+    "rd_pct_rev": [
+      0.009,
+      0.008,
+      0.007,
+      0.006,
+      0.005
+    ],
+    "sbc_pct_rev": [
+      0.006,
+      0.005,
+      0.005,
+      0.005,
+      0.005
+    ],
+    "sbc_mode": "add_back",
+    "capex_pct_rev": [
+      0.03,
+      0.028,
+      0.026,
+      0.024,
+      0.022
+    ],
+    "da_mode": "pct_of_rev",
+    "da_pct_rev": [
+      0.026,
+      0.026,
+      0.026,
+      0.026,
+      0.026
+    ],
+    "existing_ppe_da_schedule": null,
+    "new_capex_useful_life_years": null,
+    "capex_first_year_dep_factor": 1.0,
+    "dso_days": [
+      11.7,
+      11.2,
+      10.7,
+      10.2,
+      9.7
+    ],
+    "dio_days": [
+      86.3,
+      85.5,
+      84.7,
+      83.9,
+      83.1
+    ],
+    "prepaid_pct_rev": [
+      0.0241,
+      0.0241,
+      0.0241,
+      0.0241,
+      0.0241
+    ],
+    "dpo_days": [
+      43.9,
+      44.4,
+      44.9,
+      45.4,
+      45.9
+    ],
+    "deferred_rev_pct_rev": [
+      0.0291,
+      0.0311,
+      0.0331,
+      0.0351,
+      0.0371
+    ],
+    "accrued_pct_opex": [
+      0.1863,
+      0.1863,
+      0.1863,
+      0.1863,
+      0.1863
+    ],
+    "tax_mode": "flat",
+    "tax_rates": [
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "beginning_nol_balance": 0.0,
+    "nol_utilization_cap": 0.8
+  }
+}

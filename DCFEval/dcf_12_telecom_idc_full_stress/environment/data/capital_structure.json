@@ -1,0 +1,104 @@
+{
+  "valuation_date": "2025-06-30",
+  "stub_fraction": 0.5,
+  "discounting_convention": "mid_year",
+  "peer_beta_aggregation": "median",
+  "risk_free_rate": 0.0443,
+  "equity_risk_premium": 0.0508,
+  "size_premium": 0.0066,
+  "country_risk_premium": 0.0072,
+  "target_equity_weight": 0.61,
+  "target_debt_weight": 0.33,
+  "target_preferred_weight": 0.06,
+  "preferred_cost_of_capital": 0.0707,
+  "marginal_tax_rate": 0.24,
+  "debt_tranches": [
+    {
+      "tranche_name": "Revolving Credit Facility & Short-Term Debt",
+      "principal": 204.7,
+      "coupon_rate": 0.0529,
+      "market_ytm": 0.0598,
+      "maturity_year": 2026,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Senior Secured Term Loan A",
+      "principal": 477.2,
+      "coupon_rate": 0.0631,
+      "market_ytm": 0.0592,
+      "maturity_year": 2028,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Senior Unsecured Notes",
+      "principal": 583.3,
+      "coupon_rate": 0.0672,
+      "market_ytm": 0.0698,
+      "maturity_year": 2031,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Finance Lease Obligations",
+      "principal": 163.7,
+      "coupon_rate": 0.0551,
+      "market_ytm": 0.0637,
+      "maturity_year": 2029,
+      "is_convertible": false,
+      "conversion_price": null
+    },
+    {
+      "tranche_name": "Senior Convertible Notes (2030)",
+      "principal": 332.9,
+      "coupon_rate": 0.0223,
+      "market_ytm": 0.0576,
+      "maturity_year": 2030,
+      "is_convertible": true,
+      "conversion_price": 92.32
+    }
+  ],
+  "basic_shares_m": 61.3,
+  "rsu_shares_m": 1.61,
+  "option_tranches": [
+    {
+      "tranche_name": "Tranche A (2020 Grant)",
+      "shares_m": 1.34,
+      "strike_price": 29.94
+    },
+    {
+      "tranche_name": "Tranche B (2022 Grant)",
+      "shares_m": 1.23,
+      "strike_price": 44.91
+    },
+    {
+      "tranche_name": "Tranche C (2024 Grant)",
+      "shares_m": 0.96,
+      "strike_price": 88.58
+    }
+  ],
+  "terminal_value": {
+    "tv_mode": "blended_ebitda",
+    "tv_pgm_weight": 0.5,
+    "terminal_growth_rate": 0.0275,
+    "exit_multiple": 10.0
+  },
+  "sensitivity": {
+    "row_wacc_offsets": [
+      -0.01,
+      -0.005,
+      0.0,
+      0.005,
+      0.01
+    ],
+    "col_param": "exit_multiple",
+    "col_values": [
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0
+    ]
+  }
+}
